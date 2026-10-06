@@ -40,7 +40,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 <div class='paper-box-text' markdown="1">
 
 
-**CiteUnseen: Weaponizing Citations in Retrieval-Augmented Generation**
+**Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation**
 
 **Minseok Hur**, Jiho Shin, Damin Kim, Moohong Min
 
@@ -75,7 +75,7 @@ Digital Forensic Research Workshop Asia–Pacific (DFRWS APAC 2026)
 
 International Journal of Information Security (Q1)
 
-[Paper](https://link.springer.com/article/10.1007/s10207-026-01283-5) | [GitHub](https://github.com/gr8alex35/MD-SRA)
+[Paper](https://link.springer.com/article/10.1007/s10207-026-01283-5) | [GitHub](https://github.com/gr8alex35/Are-Large-Language-Models-Effective-for-Detecting-Spam-Messages)
 </div>
 </div>
 
@@ -103,7 +103,7 @@ Scientometrics (Q1)
 
 **Minseok Hur**, Jiho Shin, Moohong Min
 
-SAC '26: Proceedings of the 41th ACM/SIGAPP Symposium on Applied Computing
+SAC '26: Proceedings of the 41st ACM/SIGAPP Symposium on Applied Computing
 
 [Paper](https://dl.acm.org/doi/abs/10.1145/3748522.3779877) | [GitHub](https://github.com/gr8alex35/MD-SRA) 
 </div>
@@ -117,7 +117,7 @@ SAC '26: Proceedings of the 41th ACM/SIGAPP Symposium on Applied Computing
 
 **Minseok Hur**, Dongho Kim, Moohong Min
 
-SAC '26: Proceedings of the 41th ACM/SIGAPP Symposium on Applied Computing
+SAC '26: Proceedings of the 41st ACM/SIGAPP Symposium on Applied Computing
 
 [Paper](https://dl.acm.org/doi/abs/10.1145/3748522.3779727) | [GitHub](https://github.com/gr8alex35/SensitiveMamba) 
 </div>
