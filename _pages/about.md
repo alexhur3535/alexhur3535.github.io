@@ -18,7 +18,9 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # About Me
-Welcome to my homepage! I am a Ph.D. student studying Artificial Intelligence at Sungkyunkwan University. I am advised by Professor <a href='https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrLISwEgpgTgqgDgDwDbACoGUBSBDA9gDkwBMBnAUQHEBzAXhqA%20&categoryId=U&jojikCode1=3191'>Moohong Min</a> in the <a href='https://swlab.skku.edu/'>Software Laboratory</a>. My research sits at the intersection of large language models and security, spanning jailbreak and multimodal attacks, retrieval-augmented generation, and also forensic analysis of AI agents. I aim to understand how AI systems fail under adversarial pressure, and to turn those failure modes into defenses and accountability mechanisms that hold up outside the lab.
+**I study how AI systems leak what they shouldn't, and build tools to measure, detect, and trace that leakage so organizations can trust AI with their confidential data.**
+
+I am a Ph.D. student in Artificial Intelligence at Sungkyunkwan University, advised by Professor <a href='https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrLISwEgpgTgqgDgDwDbACoGUBSBDA9gDkwBMBnAUQHEBzAXhqA%20&categoryId=U&jojikCode1=3191'>Moohong Min</a> in the <a href='https://swlab.skku.edu/'>Software Laboratory</a>. My work focuses on retrieval-augmented generation (RAG) and LLM agents, where confidential data is most exposed today. For example, I have measured how the citation channel of RAG systems can be exploited (Cite Unseen, CIKM 2026), and built privacy-preserving trace abstraction for forensic triage of personal AI agent incidents (STAFT, DFRWS APAC 2026). I also have experience securing safety-critical systems, including FPGA development and digital assets in nuclear facilities.
 
 Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>link to my curriculum vitae</a>. (Last updated October 2026)
 
@@ -40,7 +42,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 <div class='paper-box-text' markdown="1">
 
 
-**Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation**
+**[Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation](https://dl.acm.org/doi/10.1145/3799682.3839886)**
 
 **Minseok Hur**, Jiho Shin, Damin Kim, Moohong Min
 
@@ -54,7 +56,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 <div class='paper-box-text' markdown="1">
 
 
-**STAFT: Privacy-Preserving Semantic Trace Abstraction for Forensic Triage of Personal AI Agent Incidents**
+**[STAFT: Privacy-Preserving Semantic Trace Abstraction for Forensic Triage of Personal AI Agent Incidents](https://www.sciencedirect.com/science/article/pii/S2666281726001411)**
 
 **Minseok Hur**, Jiho Shin, Moohong Min
 
