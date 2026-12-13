@@ -13,3 +13,8 @@ _pages/jing_our_story.html
 # files/ 는 공개 배포 폴더입니다. 여기 두는 파일은 커밋하면
 # 주소만 알면 누구나 내려받을 수 있으니, 공개할 것만 추적합니다.
 files/minseok_images.pptx
+
+# cv/ 는 CV LaTeX 소스입니다 (main.tex → files/Minseok_Hur_cv.pdf).
+# 지원처별 맞춤 CV 는 로컬에만 둡니다.
+cv/microsoft_internship.tex
+cv/cv_ai_safety.tex

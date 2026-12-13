@@ -22,10 +22,12 @@ redirect_from:
 
 I am a Ph.D. student in Artificial Intelligence at Sungkyunkwan University, advised by Professor <a href='https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrLISwEgpgTgqgDgDwDbACoGUBSBDA9gDkwBMBnAUQHEBzAXhqA%20&categoryId=U&jojikCode1=3191'>Moohong Min</a> in the <a href='https://swlab.skku.edu/'>Software Laboratory</a>. My work focuses on retrieval-augmented generation (RAG) and LLM agents, where confidential data is most exposed today. For example, I have measured how the citation channel of RAG systems can be exploited (Cite Unseen, CIKM 2026), and built privacy-preserving trace abstraction for forensic triage of personal AI agent incidents (STAFT, DFRWS APAC 2026). I also have experience securing safety-critical systems, including FPGA development and digital assets in nuclear facilities.
 
-Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>link to my curriculum vitae</a>. (Last updated October 2026)
+Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>link to my curriculum vitae</a>. (Last updated December 2026)
 
 
 # 🔥 News
+- *2026.11.06*: &nbsp;📄 "Cite Unseen" is now published in the **CIKM 2026** proceedings! [[DOI]](https://doi.org/10.1145/3799682.3839886)
+- *2026.08.13*: &nbsp;📄 "STAFT" is now published in **Forensic Science International: Digital Investigation** (DFRWS APAC 2026)! [[DOI]](https://doi.org/10.1016/j.fsidi.2026.302184)
 - *2026.08.07*: &nbsp;🎉🎉 "Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation" was accepted to **CIKM 2026**! See you in Rome.
 - *2026.07.10*: &nbsp;🎉🎉 "STAFT: Privacy-Preserving Semantic Trace Abstraction for Forensic Triage of Personal AI Agent Incidents" was accepted to **DFRWS APAC 2026**! See you in Singapore.
 
@@ -60,7 +62,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 **Minseok Hur**, Jiho Shin, Moohong Min
 
-Digital Forensic Research Workshop Asia–Pacific (DFRWS APAC 2026)
+Digital Forensic Research Workshop Asia–Pacific (DFRWS APAC 2026), published in *Forensic Science International: Digital Investigation*, Vol. 58
 
 <a href="/files/dfrwsapac2026_staft.pdf" target="_blank" rel="noopener">Paper</a> | [GitHub](https://github.com/alexhur3535/STAFT) 
 </div>

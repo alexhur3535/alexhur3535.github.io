@@ -1,0 +1,360 @@
+%==============================================================
+%  Academic CV
+%  Layout matched to the reference CV (Latin Modern, small-caps
+%  section headings with an accent rule, indented entries).
+%  Compile with pdfLaTeX on Overleaf.
+%==============================================================
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}                  % Latin Modern, same family as the reference
+\usepackage[left=0.6in,right=0.6in,top=0.6in,bottom=0.8in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{needspace}
+\usepackage{xcolor}
+
+%--------------------------------------------------------------
+%  Accent colour (SKKU deep green). Change the HEX here only.
+%--------------------------------------------------------------
+\definecolor{accent}{HTML}{00553C}
+% \definecolor{accent}{HTML}{006633}  % alternative, brighter green
+
+\usepackage[colorlinks=true,allcolors=accent,pdfborder={0 0 0}]{hyperref}
+
+%--------------------------------------------------------------
+%  Page style
+%--------------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\small Page \thepage\ of \pageref{LastPage}}
+
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+%--------------------------------------------------------------
+%  Section headings: small caps, accent colour, accent rule
+%--------------------------------------------------------------
+\titleformat{\section}
+  {\Large\scshape\raggedright\color{accent}}
+  {}{0em}{}[\vspace{-0.72em}{\color{accent}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{3.2ex}{0.9ex}
+
+%--------------------------------------------------------------
+%  Entry macros
+%--------------------------------------------------------------
+\newlength{\entryindent}\setlength{\entryindent}{0.2in}
+
+% \cventry{organisation}{location}{role or degree}{dates}
+\newcommand{\cventry}[4]{%
+  \needspace{3\baselineskip}
+  \vspace{0.35em}
+  \begin{tabularx}{\linewidth}{@{\hspace{\entryindent}}Xr@{}}
+    \textbf{#1} & #2 \\
+    #3 & #4 \\
+  \end{tabularx}%
+}
+
+% \cvproject{project title}{dates}{funding and collaboration line}
+\newcommand{\cvproject}[3]{%
+  \needspace{3\baselineskip}
+  \vspace{0.35em}
+  \begin{tabularx}{\linewidth}{@{\hspace{\entryindent}}>{\raggedright\arraybackslash}X@{\hspace{1.2em}}r@{}}
+    \textbf{#1} & #2 \\
+  \end{tabularx}\par
+  \hspace*{\entryindent}\begin{minipage}[t]{\dimexpr\linewidth-\entryindent\relax}#3\end{minipage}\par
+}
+
+% one-line entry with a right-aligned date
+\newcommand{\cvline}[2]{%
+  \begin{tabularx}{\linewidth}[t]{@{}X@{\hspace{1.2em}}r@{}}
+    #1 & #2 \\
+  \end{tabularx}%
+}
+
+% level 1 bullets (awards, teaching, skills, service)
+\newenvironment{cvbullets}
+  {\begin{itemize}[leftmargin=0.21in,labelsep=0.09in,itemsep=0.25em,
+     parsep=0pt,topsep=0.3em,label=$\bullet$]}
+  {\end{itemize}}
+
+% dashes under an entry
+\newenvironment{cvdash}
+  {\begin{itemize}[leftmargin=0.5in,labelindent=0.36in,labelsep=0.09in,
+     itemsep=0.3em,parsep=0pt,topsep=0.35em,label=--]}
+  {\end{itemize}}
+
+% asterisk sub-bullets under a dash
+\newenvironment{cvsub}
+  {\begin{itemize}[leftmargin=0.28in,labelsep=0.08in,itemsep=0.1em,
+     parsep=0pt,topsep=0.15em,label=$\ast$]\small}
+  {\end{itemize}}
+
+% publication lists: [C1], [J1], [W1], [S1]
+\newenvironment{publist}[1]
+  {\begin{enumerate}[labelindent=0.05in,labelwidth=0.32in,labelsep=0.1in,
+     leftmargin=0.47in,align=left,itemsep=0.35em,parsep=0pt,topsep=0.35em,
+     label={[#1\arabic*]}]}
+  {\end{enumerate}}
+
+% own name in author lists
+\newcommand{\me}{\textbf{M. Hur}}
+\newcommand{\etal}{\textit{et al.}}
+\newcommand{\award}[1]{\textbf{\color{accent}(#1)}}
+
+%==============================================================
+\begin{document}
+
+%--------------------------------------------------------------
+%  HEADER
+%--------------------------------------------------------------
+\begin{minipage}[c]{0.45\linewidth}
+  {\Huge\color{accent}Minseok Hur} \\[0.35em]
+  {\small\itshape U.S. Permanent Resident (Green Card Holder)}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.53\linewidth}
+  \raggedleft
+  Email: \href{mailto:alexhur3535@skku.edu}{alexhur3535@skku.edu} \\
+  Website: \href{https://alexhur3535.github.io/}{alexhur3535.github.io} \\
+  Scholar: \href{https://scholar.google.com/citations?user=sf_prdIAAAAJ}{sf\_prdIAAAAJ}
+\end{minipage}
+
+\vspace{0.6em}
+
+%--------------------------------------------------------------
+\section*{About Me}
+
+I am a Ph.D. student in Artificial Intelligence at Sungkyunkwan University, working in the
+Software Laboratory under Prof. Moohong Min. My research centers on the security and
+trustworthiness of machine learning systems, including adversarial robustness, jailbreaking and
+red-teaming of large language models, multimodal threat detection, and forensic analysis of
+AI agent behavior. I am a U.S. permanent resident and am authorized to work in the United
+States without visa sponsorship.
+
+%--------------------------------------------------------------
+\section*{Education}
+
+\cventry{Sungkyunkwan University}{Suwon-si, Republic of Korea}
+        {Ph.D. in Artificial Intelligence}{2026--Current}
+
+\cventry{Sungkyunkwan University}{Seoul, Republic of Korea}
+        {M.S. in Immersive Media Engineering}{2024--2026}
+
+\cventry{Sungkyunkwan University}{Seoul, Republic of Korea}
+        {B.S. in Computer Education}{2020--2024}
+
+%--------------------------------------------------------------
+% \section*{Research Interests}
+
+% \begin{cvbullets}
+%   \item AI security, LLM jailbreaking, red-teaming, and safety evaluation
+%   \item Trustworthy and robust machine learning, adversarial and multimodal attacks
+%   \item Digital forensics and threat intelligence for AI-enabled systems
+%   \item Retrieval-augmented generation, knowledge-base provenance, and watermarking
+% \end{cvbullets}
+
+%--------------------------------------------------------------
+\section*{Honors and Awards}
+
+\begin{cvbullets}
+  \item \cvline{TeX-Corps Lab Startup Exploration Team (Overseas Track), selected as Entrepreneurial Lead, Ministry of Science and ICT (MSIT), Korea}{2026}
+  \item \cvline{Graduate School Scholarship Type 2 (half-tuition, $\approx$\,\$11,500), SKKU,
+        Korea}{Mar. 2026}
+  \item \cvline{Best Student Paper Award, ISOFIC 2024, ``Procedures for Developing Secure FPGA
+        in Nuclear Power Plants'', Korea}{Dec. 2024}
+  \item \cvline{ICT Innovation Human Resources Development Scholarship (full-tuition,
+        $\approx$\,\$23,000), Ministry of Science and ICT (MSIT) / IITP, Korea}{Mar. 2024}
+  \item \cvline{Grand Award, Gyeonggi-do Metaverse Ideathon, Ministry of Science and ICT,
+        Korea}{Nov. 2023}
+  \item \cvline{Bronze Award, 2nd SKKU College of Education AI Education Hackathon, SKKU,
+        Korea}{Sep. 2022}
+  \item \cvline{Silver Award, College of Education AI Education Capstone Design Contest, SKKU,
+        Korea}{Dec. 2021}
+  \item \cvline{Encouragement Award, 2021 Capstone Design and Idea Hackathon Contest,
+        Korea Internet \& Security Agency, Korea}{Oct. 2021}
+\end{cvbullets}
+
+%--------------------------------------------------------------
+\section*{Conference Publications}
+
+\begin{publist}{C}
+  \item \me, J. Shin, D. Kim, and M. Min, ``Cite Unseen: Measuring Citation-Channel
+        Vulnerabilities in Retrieval-Augmented Generation'', in \textit{CIKM}, 2026, pp. 7246--7250.
+  \item \me, J. Shin, and M. Min, ``STAFT: Privacy-Preserving Semantic Trace Abstraction for
+        Forensic Triage of Personal AI Agent Incidents'', in \textit{DFRWS APAC}, 2026,
+        \textit{Forensic Science International: Digital Investigation 58}, p. 302184.
+  \item \me, J. Shin, and M. Min, ``MD-SRA: Multimodal Detection of SEO-based Redirection
+        Attacks'', in \textit{SAC}, 2026, pp. 1107--1116.
+  \item \me, D. Kim, and M. Min, ``SensitiveMamba: Selective State Space Modeling for Robust
+        Time Series Anomaly Detection'', in \textit{SAC}, 2026, pp. 1156--1163.
+  \item D. Kim, \me, J. Lee, and M. Min, ``Jailbreaking LLMs Through Cross-Cultural Prompts'',
+        in \textit{CIKM}, 2025, pp. 4874--4878.
+  \item J. Kim, \me, and M. Min, ``From RAG to QA-RAG: Integrating Generative AI for
+        Pharmaceutical Regulatory Compliance Process'', in \textit{SAC}, 2025, pp. 1293--1295.
+  \item \me, E. Lee, S. Seo, J. Hwang, D. Kim, M. Min, and A. Kim, ``Development of an Attack
+        Case Generation Model Based on the Characteristics of Digital Assets of Nuclear Power
+        Plants'', in \textit{CSA}, 2024.
+  \item \me, J. Shin, M. Min, and A. Kim, ``Analysis of FPGA Development Processes and
+        Associated Security Threats'', in \textit{CSA}, 2024.
+  \item \me, J. Shin, M. Min, and A. Kim, ``Procedures for Developing Secure FPGA in Nuclear
+        Power Plants'', in \textit{ISOFIC}, 2024. \award{Best Student Paper Award}
+\end{publist}
+
+%--------------------------------------------------------------
+\section*{Journal Publications}
+
+\begin{publist}{J}
+  \item \me, S. Seo, J. Hwang, and M. Min, ``Are Large Language Models Effective for Detecting
+        Spam Messages?'',
+        in \textit{International Journal of Information Security 25}, no. 4, 2026, p. 127.
+  \item Y. Lee, \me, and M. Min, ``Evidence Access Design for LLM-based Scientometrics:
+        Graph-based Evidence Augmentation over Semantic Retrieval'', in \textit{Scientometrics},
+        2026, pp. 1--35.
+\end{publist}
+
+%--------------------------------------------------------------
+% \section*{Under Submission}
+
+% \begin{publist}{S}
+%   \item \me, \etal, ``KNOT: Watermarking Retrieval-Augmented Knowledge Bases via Multi-hop
+%         Traces'', in \textit{Submission to WSDM}, 2027.
+% \end{publist}
+
+%--------------------------------------------------------------
+\section*{Research Experience}
+
+\cventry{University of Michigan}{Ann Arbor, MI, USA}
+        {Summer Visiting Researcher, Kresge Hearing Research Institute}{Summer 2026}
+\begin{cvdash}
+  \item Analyzed auditory-nerve time-series data with machine learning and deep learning
+        methods in Prof. Jun Hee Kim's laboratory
+\end{cvdash}
+
+\cventry{Sungkyunkwan University}{Suwon-si, Republic of Korea}
+        {Graduate Researcher, Software Laboratory}{2024--Current}
+\begin{cvdash}
+  \item Conducted government- and industry-funded research on AI security, illicit content
+        detection, and cyber threat intelligence (see below)
+\end{cvdash}
+
+%--------------------------------------------------------------
+\section*{Research Projects}
+
+\cvproject{AI-based Diagnosis of Floor Impact Sound Reduction Performance in Apartment
+           Buildings}{Jun. 2026--Present}
+          {Funded by the Korea Agency for Infrastructure Technology Advancement (KAIA),
+           in industry collaboration with MetaInnotech}
+\begin{cvdash}
+  \item Advancing the AI analysis engine for AIoT-measured floor impact sound data for automatic
+        measurement quality assessment, and an MLOps pipeline for continuous retraining and
+        performance monitoring
+\end{cvdash}
+
+\cvproject{Development of an Integrated Narcotics Investigation System Linked to Dark Web and
+           Virtual Asset Transaction Tracing}{Jan. 2026--Present}
+          {Funded by the Korean National Police Agency (KNPA) and the Ministry of Science and
+           ICT (MSIT), managed by the Korea Institute of Police Technology (KIPoT)}
+\begin{cvdash}
+  \item Developing deep learning techniques for detecting and identifying illicit drug
+        advertisements on social media, dark web, and Telegram, covering drug slang database
+        construction, multimodal advertisement classification, and adaptive handling of evolving
+        slang and obfuscation patterns
+\end{cvdash}
+
+\cvproject{Attack Scenario Analysis and Hybrid RAG Knowledge Base Construction Based on
+           MITRE ATT\&CK and D3FEND}{Jan. 2026--Present}
+          {Part of the \textit{Development of an AI White-Hacker-based Zero-Hacking System}
+           program led by the Korea Institute of Science and Technology Information (KISTI),
+           in collaboration with KAIST}
+\begin{cvdash}
+  \item Designing and building the ATT\&CK/D3FEND-grounded knowledge database that enables an
+        LLM-based attack profiler to reason over multi-stage intrusion scenarios
+\end{cvdash}
+
+\cvproject{Development of Cyber Security Regulation Technologies for Programmable Logic Devices
+           in the Development Phase of New Nuclear Reactors}{Mar.--Dec. 2025}
+          {Funded by the Korea Foundation of Nuclear Safety (KoFONS)}
+\begin{cvdash}
+  \item Analyzed the FPGA development lifecycle, existing nuclear safety regulatory requirements,
+        and known security vulnerabilities to derive development-phase cybersecurity requirements
+\end{cvdash}
+
+\cvproject{Analysis of Security Evaluation Techniques for Boundary Protection to Support
+           Defense-in-Depth Strategies in Nuclear Facilities}{Jul.--Dec. 2024}
+          {Funded by the Korea Institute of Nuclear Nonproliferation and Control (KINAC)}
+\begin{cvdash}
+  \item Surveyed boundary protection technologies applied to essential digital assets in nuclear
+        facilities, developed security inspection procedures, and proposed regulatory application
+        measures supporting the revision of the KINAC/RS-015 inspection and audit guideline
+\end{cvdash}
+
+%--------------------------------------------------------------
+\section*{Entrepreneurship}
+
+\cventry{Team Dandelion}{Seoul, Korea \& Washington, DC, USA}
+        {Entrepreneurial Lead (EL), TeX-Corps Lab Startup Exploration Program}{2026--Present}
+\begin{cvdash}
+  \item Selected for the TeX-Corps program of the Ministry of Science and ICT (MSIT), modeled
+        on the NSF I-Corps program, in the overseas education track with KRW 45M
+        ($\approx$\,\$33,000) in total team funding
+  \item Leading the development of an LLM- and RAG-based compliance agent and SaaS platform
+        that streamlines regulatory audit workflows (ISMS-P, ISO 27001, CMMC) through
+        regulation-grounded QA, evidence-to-control mapping, and AI-driven mock audits
+  \item Conducted 30+ customer discovery interviews in Washington, DC with small U.S. defense
+        industrial base subcontractors preparing for CMMC Level 2 certification
+\end{cvdash}
+
+
+%--------------------------------------------------------------
+\section*{Teaching Experience}
+
+\begin{cvbullets}
+  \item \cvline{\textbf{Machine Learning}, Teaching Assistant, Sungkyunkwan University}{Fall 2026}
+  \item \cvline{\textbf{Derivatives}, Teaching Assistant, Sungkyunkwan University}{Fall 2026}
+  \item \cvline{\textbf{Introduction to Data Analysis and AI}, Teaching Assistant,
+        Sungkyunkwan University}{Spring 2026}
+  \item \cvline{\textbf{AI Basics \& Uses}, Teaching Assistant, Sungkyunkwan
+        University}{Spring 2024--Fall 2025} \\
+        \textit{Six semesters, from 2024 Spring through 2025 Fall}
+  \item \cvline{\textbf{R\&E (Research and Education) Program}, Seoul Science High
+        School}{Mar.--Dec. 2024} \\
+        Designed and led the R\&E program organized by Seoul Science High School, mentoring the
+        student project \textit{Developing a Spam Detection Model Specifically Designed for
+        Adolescents}
+  \item \cvline{\textbf{Problem Solving and Algorithm}, Teaching Assistant,
+        Sungkyunkwan University}{Fall 2023}
+  \item \cvline{\textbf{Teaching Practicum Student}, Sunae High School}{Apr. 2023}
+\end{cvbullets}
+
+%--------------------------------------------------------------
+\section*{Reviewing Experience}
+
+\begin{cvbullets}
+  \item Conferences: CIKM '26, SAC '26
+\end{cvbullets}
+
+%--------------------------------------------------------------
+\section*{Skills}
+
+\begin{cvbullets}
+  \item Languages: Python, C/C++, SQL, Bash, \LaTeX
+  \item Software Tools: PyTorch, Transformers, Scikit-Learn, NumPy, Pandas, Git, Docker, Neo4j
+  \item Spoken Languages: Korean (native), English (professional)
+\end{cvbullets}
+
+%--------------------------------------------------------------
+% \section*{Extracurricular Activities}
+
+% \begin{cvbullets}
+%   \item \cvline{[Activity] at [Organization]}{202X--202X} \\
+%         {[Short one-line description of what you did]}
+% \end{cvbullets}
+
+\end{document}
