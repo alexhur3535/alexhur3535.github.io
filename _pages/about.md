@@ -22,7 +22,7 @@ redirect_from:
 
 I am a Ph.D. student in Artificial Intelligence at Sungkyunkwan University, advised by Professor <a href='https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrLISwEgpgTgqgDgDwDbACoGUBSBDA9gDkwBMBnAUQHEBzAXhqA%20&categoryId=U&jojikCode1=3191'>Moohong Min</a> in the <a href='https://swlab.skku.edu/'>Software Laboratory</a>. My work focuses on retrieval-augmented generation (RAG) and LLM agents, where confidential data is most exposed today. For example, I have measured how the citation channel of RAG systems can be exploited (Cite Unseen, CIKM 2026), and built privacy-preserving trace abstraction for forensic triage of personal AI agent incidents (STAFT, DFRWS APAC 2026). I also have experience securing safety-critical systems, including FPGA development and digital assets in nuclear facilities.
 
-Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>link to my curriculum vitae</a>. (Last updated December 2026)
+Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>link to my curriculum vitae</a>. (Last updated December 13, 2026)
 
 
 # 🔥 News

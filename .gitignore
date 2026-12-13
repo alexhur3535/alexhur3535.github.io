@@ -14,8 +14,10 @@ _pages/jing_our_story.html
 # 주소만 알면 누구나 내려받을 수 있으니, 공개할 것만 추적합니다.
 files/minseok_images.pptx
 
-# cv/ 는 CV LaTeX 소스입니다 (main.tex → files/Minseok_Hur_cv.pdf).
+# cv/ 는 CV LaTeX 소스입니다. 사이트의 files/Minseok_Hur_cv.pdf 는 현재
+# microsoft_research_secure_agents.tex 를 컴파일한 PDF 입니다 (2026-12-13).
 # 지원처별 맞춤 CV 는 로컬에만 둡니다.
 cv/microsoft_internship.tex
 cv/cv_ai_safety.tex
 cv/microsoft_research_secure_agents.tex
+cv/*.pdf
