@@ -63,7 +63,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 **Minseok Hur**, Jiho Shin, Damin Kim, Moohong Min
 
-35th ACM International Conference on Information and Knowledge Management (CIKM 2026)
+35th ACM International Conference on Information and Knowledge Management (CIKM 2026), Short Paper
 
 <a href="/files/cikm2026_short_cite_unseeen.pdf" target="_blank" rel="noopener">Paper</a> | [GitHub](https://github.com/alexhur3535/CiteUnseen) 
 </div>
