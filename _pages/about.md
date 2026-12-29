@@ -51,7 +51,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 20th ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper
 
-<a href="/files/wsdm2027_short_language_invariance_router.pdf" target="_blank" rel="noopener">Paper</a> | [GitHub](https://github.com/alexhur3535/multilingual-routing-invariance)
+<a href="/files/wsdm2027_short_language_invariance_router.pdf" target="_blank" rel="noopener">Paper</a> | <a href="/files/LanguageInvariance_WSDM2027_Poster.pdf" target="_blank" rel="noopener">Poster</a> | [GitHub](https://github.com/alexhur3535/multilingual-routing-invariance)
 </div>
 </div>
 
