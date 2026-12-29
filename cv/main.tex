@@ -142,7 +142,7 @@ States without visa sponsorship.
 \section*{Education}
 
 \cventry{Sungkyunkwan University}{Suwon-si, Republic of Korea}
-        {Ph.D. in Artificial Intelligence}{2026--Current}
+        {Ph.D. in Artificial Intelligence}{2026--Aug. 2028 (expected)}
 
 \cventry{Sungkyunkwan University}{Seoul, Republic of Korea}
         {M.S. in Immersive Media Engineering}{2024--2026}
@@ -164,6 +164,9 @@ States without visa sponsorship.
 \section*{Honors and Awards}
 
 \begin{cvbullets}
+  \item \cvline{1st Place, Preliminary Round, AI Cyber Defense Contest (ACDC) 2026, Ministry of
+        Science and ICT (MSIT) / KISA / KISIA, Korea}{2026}
+  \item \cvline{4th Place, Forensic Rodeo, DFRWS APAC 2026}{2026}
   \item \cvline{TeX-Corps Lab Startup Exploration Team (Overseas Track), selected as Entrepreneurial Lead, Ministry of Science and ICT (MSIT), Korea}{2026}
   \item \cvline{Graduate School Scholarship Type 2 (half-tuition, $\approx$\,\$11,500), SKKU,
         Korea}{Mar. 2026}
@@ -185,6 +188,8 @@ States without visa sponsorship.
 \section*{Conference Publications}
 
 \begin{publist}{C}
+  \item \me, T. Yun, G. Kim, and M. Min, ``When Does Language Invariance Fail? Routing
+        Multilingual Queries Through the Weak Model's Eyes'', in \textit{WSDM}, 2027, to appear.
   \item \me, J. Shin, D. Kim, and M. Min, ``Cite Unseen: Measuring Citation-Channel
         Vulnerabilities in Retrieval-Augmented Generation'', in \textit{CIKM}, 2026, pp. 7246--7250.
   \item \me, J. Shin, and M. Min, ``STAFT: Privacy-Preserving Semantic Trace Abstraction for
@@ -296,6 +301,21 @@ States without visa sponsorship.
 \end{cvdash}
 
 %--------------------------------------------------------------
+\section*{LLM Post-Training Projects}
+
+\cvproject{Advanced Topics in Large Language Models, Course Projects}{Fall 2026}
+          {Sungkyunkwan University; own implementations in PyTorch, Transformers, and vLLM}
+\begin{cvdash}
+  \item Implemented GRPO from scratch (DAPO clip-higher, token-level loss, truncation penalty)
+        with vLLM rollouts and in-process weight sync on a 2-GPU policy/rollout split, raising
+        Qwen3-0.6B GSM8K accuracy from 64.1\% to 78.9\%
+  \item Built Hydra-style Medusa heads with tree verification on the GRPO model, cutting
+        target-model calls by 2.85$\times$ (1.6--2.2$\times$ wall-clock) with no accuracy loss
+  \item Fine-tuned Qwen3-1.7B with parameter-budgeted LoRA (5M / 50M) for code-switched
+        translation on 21.5K synthetic and public pairs, improving chrF++ from 52.8 to 65.7
+\end{cvdash}
+
+%--------------------------------------------------------------
 \section*{Entrepreneurship}
 
 \cventry{Team Dandelion}{Seoul, Korea \& Washington, DC, USA}
@@ -345,7 +365,9 @@ States without visa sponsorship.
 
 \begin{cvbullets}
   \item Languages: Python, C/C++, SQL, Bash, \LaTeX
-  \item Software Tools: PyTorch, Transformers, Scikit-Learn, NumPy, Pandas, Git, Docker, Neo4j
+  \item Software Tools: PyTorch, Transformers, PEFT, vLLM, Scikit-Learn, NumPy, Pandas, Git,
+        Docker, Neo4j
+  \item LLM Post-Training: GRPO (reinforcement learning), LoRA, speculative decoding (Medusa)
   \item Spoken Languages: Korean (native), English (professional)
 \end{cvbullets}
 
