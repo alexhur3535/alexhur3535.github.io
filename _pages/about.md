@@ -26,7 +26,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 
 # 🔥 News
-- *2026.12.30*: &nbsp;🎉🎉 "When Does Language Invariance Fail? Routing Multilingual Queries Through the Weak Model's Eyes" was accepted to **WSDM 2027** (short paper)! See you in Hong Kong.
+- *2026.12.30*: &nbsp;🎉🎉 "When Does Language Invariance Fail? Routing Multilingual Queries Through the Weak Model's Eyes" was accepted to **WSDM 2027**! See you in Hong Kong.
 - *2026.11.06*: &nbsp;📄 "Cite Unseen" is now published in the **CIKM 2026** proceedings! [[DOI]](https://doi.org/10.1145/3799682.3839886)
 - *2026.08.13*: &nbsp;📄 "STAFT" is now published in **Forensic Science International: Digital Investigation** (DFRWS APAC 2026)! [[DOI]](https://doi.org/10.1016/j.fsidi.2026.302184)
 - *2026.08.07*: &nbsp;🎉🎉 "Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation" was accepted to **CIKM 2026**! See you in Rome.
@@ -49,7 +49,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 **Minseok Hur**, Taehyeon Yun, Geonwoo Kim, Moohong Min
 
-20th ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper
+20th ACM International Conference on Web Search and Data Mining (WSDM 2027)
 
 <a href="/files/wsdm2027_short_language_invariance_router.pdf" target="_blank" rel="noopener">Paper</a> | <a href="/files/LanguageInvariance_WSDM2027_Poster.pdf" target="_blank" rel="noopener">Poster</a> | [GitHub](https://github.com/alexhur3535/multilingual-routing-invariance)
 </div>
@@ -63,7 +63,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 **Minseok Hur**, Jiho Shin, Damin Kim, Moohong Min
 
-35th ACM International Conference on Information and Knowledge Management (CIKM 2026), Short Paper
+35th ACM International Conference on Information and Knowledge Management (CIKM 2026)
 
 <a href="/files/cikm2026_short_cite_unseeen.pdf" target="_blank" rel="noopener">Paper</a> | [GitHub](https://github.com/alexhur3535/CiteUnseen) 
 </div>
