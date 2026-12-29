@@ -26,6 +26,7 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 
 # 🔥 News
+- *2026.12.30*: &nbsp;🎉🎉 "When Does Language Invariance Fail? Routing Multilingual Queries Through the Weak Model's Eyes" was accepted to **WSDM 2027** (short paper)! See you in Hong Kong.
 - *2026.11.06*: &nbsp;📄 "Cite Unseen" is now published in the **CIKM 2026** proceedings! [[DOI]](https://doi.org/10.1145/3799682.3839886)
 - *2026.08.13*: &nbsp;📄 "STAFT" is now published in **Forensic Science International: Digital Investigation** (DFRWS APAC 2026)! [[DOI]](https://doi.org/10.1016/j.fsidi.2026.302184)
 - *2026.08.07*: &nbsp;🎉🎉 "Cite Unseen: Measuring Citation-Channel Vulnerabilities in Retrieval-Augmented Generation" was accepted to **CIKM 2026**! See you in Rome.
@@ -39,6 +40,20 @@ Here is a <a href='/files/Minseok_Hur_cv.pdf' target='_blank' rel='noopener'>lin
 
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">WSDM 2027 | Conference</div><img src='images/wsdm2027.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+
+**When Does Language Invariance Fail? Routing Multilingual Queries Through the Weak Model's Eyes**
+
+**Minseok Hur**, Taehyeon Yun, Geonwoo Kim, Moohong Min
+
+20th ACM International Conference on Web Search and Data Mining (WSDM 2027), Short Paper
+
+<a href="/files/wsdm2027_short_language_invariance_router.pdf" target="_blank" rel="noopener">Paper</a>
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CIKM 2026 | Conference</div><img src='images/citeunseen.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
